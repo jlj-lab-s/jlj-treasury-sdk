@@ -1,0 +1,42 @@
+{
+  "name": "jlj-treasury",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/Node & Python SDK + Stdio MCP Server for JLJ Treasury API: AEB Norma 43 parser & balance auditor, SEPA Creditor ID (AT-02), ISO 20022 pain.001 (34.14) & pain.008 (19.14 CORE/B2B), camt.053 parser, and deterministic invoice reconciliation.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "jlj-treasury": "mcp/jlj-treasury-mcp.mjs"
+  },
+  "files": [
+    "src/",
+    "mcp/",
+    "python/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jlj-lab-s/jlj-treasury-sdk.git"
+  },
+  "homepage": "https://treasury-api.specgrid-api.workers.dev",
+  "keywords": [
+    "norma43",
+    "cuaderno43",
+    "sepa",
+    "iso20022",
+    "pain001",
+    "pain008",
+    "camt053",
+    "reconciliation",
+    "treasury",
+    "mcp",
+    "mcp-server",
+    "fintech",
+    "jlj-lab"
+  ],
+  "license": "MIT"
+}

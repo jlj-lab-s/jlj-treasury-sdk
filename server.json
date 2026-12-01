@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "dev.workers.specgrid-api.treasury-api/jlj-treasury",
+  "description": "Deterministic European treasury & banking MCP server by JLJ Lab: AEB Norma 43 parser & balance auditor, SEPA Creditor ID (AT-02), ISO 20022 pain.001/pain.008/camt.053, and invoice reconciliation.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/jlj-lab-s/jlj-treasury-sdk",
+    "source": "github"
+  },
+  "websiteUrl": "https://treasury-api.specgrid-api.workers.dev/mcp-server-sepa-iso20022-norma43/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://treasury-api.specgrid-api.workers.dev/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "jlj-treasury",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "JLJ_TREASURY_API_KEY",
+          "description": "Polar.sh Bearer license key (JLJ-...) for authenticated JLJ Treasury API/MCP calls.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

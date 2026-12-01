@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jlj-treasury"
+version = "1.0.0"
+description = "Zero-dependency Python 3 SDK for JLJ Treasury API (AEB Norma 43, SEPA Creditor ID AT-02, ISO 20022 pain.001/pain.008/camt.053 & Deterministic Invoice Reconciliation)."
+readme = "../README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["norma43", "cuaderno43", "sepa", "iso20022", "pain001", "pain008", "camt053", "reconciliation", "treasury"]
+
+[tool.setuptools]
+py-modules = ["jlj_treasury"]
