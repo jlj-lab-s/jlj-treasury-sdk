@@ -79,6 +79,22 @@ client = JljTreasuryClient(api_key=os.environ.get("JLJ_TREASURY_API_KEY"))
 print(client.generate_creditor_id("ES", "B85905495", "000"))
 ```
 
+## Quickstart — PHP 8+ (Laravel / WooCommerce / PrestaShop)
+
+```php
+<?php
+require_once __DIR__ . '/php/JLJTreasuryClient.php';
+
+$client = new \JLJLab\Treasury\JLJTreasuryClient(apiKey: getenv('JLJ_TREASURY_API_KEY') ?: null);
+$cid = $client->generateCreditorId('ES', 'B85905495', '000');
+echo $cid['normalized'] . PHP_EOL;
+```
+
+## No-Code Templates & API Tools (1-Click Import)
+- **n8n Workflow:** [`n8n/jlj-norma43-sepa-reconcile-workflow.json`](./n8n/jlj-norma43-sepa-reconcile-workflow.json)
+- **Make.com Blueprint:** [`make/jlj-treasury-sepa-make-blueprint.json`](./make/jlj-treasury-sepa-make-blueprint.json)
+- **Postman Collection v2.1:** [`postman/jlj-treasury.postman_collection.json`](./postman/jlj-treasury.postman_collection.json)
+
 ## Pricing & Instant API Key (Polar.sh MoR)
 - **Starter ($19/mo · 10,000 req/mo):** [Subscribe via Polar.sh](https://buy.polar.sh/polar_cl_hbJIuq7U8kFjONnDGVJRn42XxljYxAqFrWnig4ani0f)
 - **Growth ($49/mo · 100,000 req/mo):** [Subscribe via Polar.sh](https://buy.polar.sh/polar_cl_aPr8CE88rNVAejyTvgPXVQUUEnkCw6COLJfIE4JY12C)

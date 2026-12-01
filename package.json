@@ -1,7 +1,7 @@
 {
   "name": "jlj-treasury",
-  "version": "1.0.0",
-  "description": "Zero-dependency TypeScript/Node & Python SDK + Stdio MCP Server for JLJ Treasury API: AEB Norma 43 parser & balance auditor, SEPA Creditor ID (AT-02), ISO 20022 pain.001 (34.14) & pain.008 (19.14 CORE/B2B), camt.053 parser, and deterministic invoice reconciliation.",
+  "version": "1.1.0",
+  "description": "Zero-dependency TypeScript/Node, Python, PHP 8+, n8n, Make.com & Postman SDK + Stdio MCP Server for JLJ Treasury API: AEB Norma 43 parser & balance auditor, SEPA Creditor ID (AT-02), ISO 20022 pain.001 (34.14) & pain.008 (19.14 CORE/B2B), camt.053 parser, and deterministic invoice reconciliation.",
   "type": "module",
   "main": "./src/index.ts",
   "bin": {
@@ -11,6 +11,10 @@
     "src/",
     "mcp/",
     "python/",
+    "php/",
+    "n8n/",
+    "make/",
+    "postman/",
     "server.json",
     "README.md",
     "LICENSE"

@@ -18,5 +18,8 @@ jobs:
         run: node --check mcp/jlj-treasury-mcp.mjs
       - name: Check Python syntax
         run: python3 -m py_compile python/jlj_treasury.py
-      - name: Validate server.json
-        run: node -e "JSON.parse(require('fs').readFileSync('server.json','utf8'))"
+      - name: Check PHP 8+ syntax
+        run: php -l php/JLJTreasuryClient.php
+      - name: Validate JSON manifests & templates
+        run: |
+          node -e "for (const f of ['package.json','server.json','n8n/jlj-norma43-sepa-reconcile-workflow.json','make/jlj-treasury-sepa-make-blueprint.json','postman/jlj-treasury.postman_collection.json']) { JSON.parse(require('fs').readFileSync(f,'utf8')); console.log('OK', f); }"

@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "dev.workers.specgrid-api.treasury-api/jlj-treasury",
   "description": "Deterministic European treasury & banking MCP server by JLJ Lab: AEB Norma 43 parser & balance auditor, SEPA Creditor ID (AT-02), ISO 20022 pain.001/pain.008/camt.053, and invoice reconciliation.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": {
     "url": "https://github.com/jlj-lab-s/jlj-treasury-sdk",
     "source": "github"
@@ -18,7 +18,7 @@
     {
       "registryType": "npm",
       "identifier": "jlj-treasury",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         {
